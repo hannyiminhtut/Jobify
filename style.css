@@ -1,0 +1,296 @@
+html, body {
+    height: 100%; /* Ensures both HTML and body fill the viewport height */
+    margin: 0;    /* Removes default margin */
+    padding: 0;   /* Removes default padding */
+    background-image: linear-gradient(
+        to bottom right,
+        #0A0A33,
+        #0F0F40
+    );
+    background-attachment: fixed; /* Ensures the background stays in place */
+    background-size: cover;       /* Makes the background cover the full area without repeating */
+}
+
+
+.nav-item a{
+    transition:.5s ease-in-out;
+    color:white;
+}
+
+
+.nav-item a:hover{
+    color:skyblue;
+    font-weight: 400;
+}
+
+.nav-item .a:active {
+    color: white !important; /* Retain your desired color */
+    background-color: transparent !important; /* Prevent background color change */
+}
+
+
+.nav-btn{
+    background: transparent;
+
+}
+
+/* Change the hamburger icon color to white */
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba(255, 255, 255, 1)' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+.btn-primary {
+    height: 55px;
+    border-width: 2px;
+    --bs-btn-font-weight: 500;
+    --bs-btn-color: white; 
+    --bs-btn-bg: #0B1B32; 
+    --bs-btn-border-color: #a9a9a9; 
+    --bs-btn-border-radius: .4rem;
+    --bs-btn-hover-color:white; 
+   /* --bs-btn-hover-border-color: #5a3da0; */
+    --bs-btn-focus-shadow-rgb: 178, 63, 251; 
+    --bs-btn-active-color: white; 
+    --bs-btn-active-bg: #32509d; 
+  /*  --bs-btn-active-border-color: #32509d; */
+}
+
+.btn-outline-primary {
+    border-width: 1px;
+    --bs-btn-font-weight: 200;
+    --bs-btn-color: white;
+    --bs-btn-bg: transparent;
+    --bs-btn-border-color: white;
+    --bs-btn-border-radius: .7rem;
+    --bs-btn-hover-color: skyblue;
+    --bs-btn-hover-bg:transparent ;
+    --bs-btn-hover-border-color: white;
+    --bs-btn-active-bg:transparent;
+    /*
+    --bs-btn-focus-shadow-rgb: rgb(139,112,112);
+    --bs-btn-active-color: #FF8C8C;
+    --bs-btn-active-bg: white;
+    --bs-btn-active-border-color: #FF8C8C;*/
+}
+
+.btn-creation:hover{
+    box-shadow: 0px 0px 10px aliceblue;
+    border:none;
+}
+
+
+.search-job{
+    border:1px solid white;
+    background: transparent;
+    background-color: white;
+}
+
+
+.search-job:focus::placeholder{
+    color:white;
+}
+
+
+.search-job::placeholder{
+    color:gray;
+}
+
+.carousel-container {
+    width: 100%;
+    height: 100vh; /* Full viewport height */
+    overflow: hidden;
+}
+
+.carousel-inner img {
+    width: 100%;
+    height: 350px; /* Full viewport height */
+    object-fit: cover; /* Ensures images scale properly */
+    display: block;
+}
+
+.fdesign{
+   border: 1px solid rgb(0, 191, 255);
+   background-color: #1A1A50 ;
+   
+
+}
+
+.jobdetail{
+   
+    border:1px solid aliceblue;
+}
+
+.form_control{
+    height:40px;
+    width:800px;
+}
+
+
+.makecenter{
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    margin: 0 !important;
+}
+
+.round-img{
+    border: 3px solid  #007bff;
+    border-radius: 50%;
+    height:100px;
+}
+
+.profile{
+   background-color: transparent;
+}
+
+/* dropdown bg color */
+.dropdown-menu {
+    background-color: lightslategray;
+  }
+
+.dropdown-item {
+    background-color:transparent !important; /* Item background stays black */
+  }
+
+.ps-custom {
+    padding-left: 4.8rem; /* You can adjust this value to your needs */
+}
+
+.btn-upload {
+    background-color: #007bff;
+    color: white;
+    width: 100%;
+}
+.btn-upload:hover {
+    background-color: #0056b3;
+    color: white;
+}
+
+.custom-bg-color {
+    background-color: red; /* Your desired background color */
+}
+
+/*Introduction of Jobify */
+
+/* Container styling */
+.container {
+    margin-top: 0 !important; /* Removes top margin */
+    padding: 15px; /* Keep padding for spacing inside */
+}
+
+/* Styling for the Jobify Intro Section */
+.text-intro {
+    text-align: left;
+    margin: auto;
+    padding: 20px;
+}
+
+.intro-heading {
+    font-size: 1.5rem; /* Reduced size */
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.intro-text {
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.6;
+}
+
+/* Style for "Looking to work in Myanmar?" Section */
+.horizontal-card {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: rgba(227, 227, 233, 0.418);
+    width: 100%;
+}
+
+.large-img {
+    max-width: 50%; /* Increase this to make image take more space */
+    height: auto;
+    border-radius: 10px;
+}
+
+.text-container {
+    flex-grow: 1;
+    padding-left: 20px; /* Spacing between text and image */
+    text-align: left;
+}
+
+.text-container h3 {
+    color: #0F0F40;
+    margin-bottom: 10px;
+}
+
+.text-container .btn {
+    display: block; /* Keeps button on a new line */
+    margin-top: 10px;
+    width: max-content; /* Makes the button fit its content */
+    padding: 10px 20px; /* Provides balanced spacing */
+    text-align: center; /* Ensures text is centered */
+    background-color: #24055a;
+    border-color: #21025b;
+    font-weight: bold; /* Makes text more readable */
+    border-radius: 8px; /* Optional: Makes button more rounded */
+}
+
+/* Container and General Styling */
+.container {
+    margin-top: 5rem;
+    padding: 0 15px;
+}
+
+.text-intro {
+    text-align: center; /* Centering text */
+    border-radius: 10px; /* Rounded corners */
+    padding: 30px;
+    margin: 0 auto;
+    max-width: 900px; /* Max width for large screens */
+    box-shadow: 0 4px 12px navy; /* Light shadow for subtle depth */
+}
+
+.text-intro h3 {
+    font-size: 1.8rem; /* Keeping your original font size */
+    font-weight: bold;
+    color: skyblue;
+    margin-bottom: 15px; /* Space below heading */
+    padding: 0 15px;
+    position: relative;
+    transition: color 0.4s ease;
+}
+
+.text-intro h2 i {
+    margin-right: 10px; /* Spacing between icon and text */
+    color: skyblue; /* Icon color */
+}
+
+.text-intro p {
+    font-size: 1.2rem; /* Original paragraph size */
+    font-weight: 400; /* Lighter text weight */
+    color: rgba(255, 255, 255, 0.9); /* Light white with some transparency for effect */
+    line-height: 1.7; /* Comfortable line height for readability */
+    margin-top: 10px;
+    padding: 0 15px;
+    transition: color 0.4s ease; /* Smooth transition for hover */
+}
+
+
+
+/* Responsive design for mobile screens */
+@media (max-width: 768px) {
+    .text-intro {
+        padding: 20px; /* Reduce padding for small screens */
+    }
+
+    .text-intro h2 {
+        font-size: 1.5rem; /* Slightly smaller heading for mobile */
+    }
+
+    .text-intro p {
+        font-size: 1rem; /* Adjust paragraph font for smaller screens */
+    }
+}

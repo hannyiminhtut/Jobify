@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+
+.card { 
+    max-width: 85%; /* Make sure cards fit in their columns */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    border-radius: 8px; /* Rounded corners */
+}
+
+.card img {
+    height: 300px; /* Adjusted image height */
+    object-fit: cover; /* Ensure the image fits */
+    border-top-left-radius: 1px;
+    border-top-right-radius: 1px;
+    
+}
+
+.card-body {
+    padding: 10px; /* Reduce padding for compact design */
+}
+
+.card-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 0.4rem;
+}
+
+.card-text {
+    font-size: 0.9rem;
+    color: #555;
+    text-align: center;
+}
+
+.row {
+    justify-content: center; /* Center-align all columns in the row */
+    gap: 0.2rem; /* Reduce space between cards */
+}

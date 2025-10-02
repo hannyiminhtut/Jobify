@@ -1,0 +1,44 @@
+.horizontal-card {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #073980;
+    width: 100%;
+    border:1px solid rgb(0, 191, 255);
+}
+
+.large-img {
+    max-width: 50%; /* Increase this to make image take more space */
+    height: auto;
+    border-radius: 10px;
+}
+
+.text-container {
+    flex-grow: 1;
+    padding-left: 20px; /* Spacing between text and image */
+    text-align: left;
+}
+
+.text-container h4 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+
+.text-container .btn {
+    height:50px;
+    width:200px;
+    display: block; /* Keeps button on a new line */
+    margin-top: 10px;
+    width: max-content; /* Makes the button fit its content */
+    padding: 10px 20px; /* Provides balanced spacing */
+    text-align: center; /* Ensures text is centered */
+    background-color: #24055a;
+    border-color: #21025b;
+    font-weight: bold; /* Makes text more readable */
+    border-radius: 25px; /* Optional: Makes button more rounded */
+}
+
+

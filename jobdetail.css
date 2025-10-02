@@ -1,0 +1,123 @@
+html, body {
+    height: 100%; /* Ensures both HTML and body fill the viewport height */
+    margin: 0;    /* Removes default margin */
+    padding: 0;   /* Removes default padding */
+    background-image: linear-gradient(
+        to bottom right,
+        #0A0A33,
+        #0F0F40
+    );
+    background-attachment: fixed; /* Ensures the background stays in place */
+    background-size: cover;       /* Makes the background cover the full area without repeating */
+}
+
+.container{
+    max-width: 700px;
+}
+
+.jobdetail {
+    background-color: aliceblue;
+    border: 2px solid black;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.5); /* Darker shadow */
+    border-radius: 8px;
+    padding: 20px;
+    width: 50%; /* Set a specific width (50% of the page width, can adjust as needed) */
+    margin: 0 auto; /* This will center the div horizontally */
+}
+
+
+
+.custom-paragraph {
+    font-family: 'Dancing Script', cursive; /* A beautiful, cursive font */
+    font-size: 22px; /* Size that stands out but isn’t too large */
+    font-weight: bold; /* Bold for a stronger presence */
+    color:white; /* Elegant, dark gray color */
+    text-align: center; /* Center the text */
+    margin-top: 20px; /* Top margin for spacing */
+    letter-spacing: 0.5px; /* Gentle spacing between letters */
+    line-height: 1.8; /* Enough line height for readability */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1); /* Soft shadow for a sophisticated look */
+}
+
+/* Style for the button */
+.btn-creation {
+    border: 2px solid black; /* Black border */
+    color: black; /* Black text color */
+    background-color: #90D5FF; /* Transparent background */
+    font-weight: bold;
+}
+
+/* Button hover effects */
+.btn-creation:hover {
+    color: white; /* White text color on hover */
+    background-color: #000C66; /* Dark blue background on hover */
+    border-color: #000C66; /* Border color changes to match the background */
+}
+
+/* Remove blue background when button is clicked */
+.btn-creation:active,
+.btn-creation:focus {
+    background-color: #000C66 !important; /* Keep the transparent background */
+    border-color: black !important; /* Keep the black border */
+    outline: none; /* Remove the outline if any */
+}
+
+.btn-edit {
+    border: 2px solid black; /* Black border */
+    color: black; /* Black text color */
+    background-color: #90EE90; /* Transparent background */
+    font-weight: bold;
+}
+
+/* Button hover effects */
+.btn-edit:hover {
+    color: white; /* White text color on hover */
+    background-color:green; /* Dark blue background on hover */
+    border-color: green; /* Border color changes to match the background */
+}
+
+/* Remove blue background when button is clicked */
+.btn-edit:active,
+.btn-edit:focus {
+    background-color: green !important; /* Keep the transparent background */
+    border-color: black !important; /* Keep the black border */
+    outline: none; /* Remove the outline if any */
+}
+
+.btn-delete {
+    border: 2px solid black; /* Black border */
+    color: black; /* Black text color */
+    background-color: #F67280; /* Transparent background */
+    font-weight: bold;
+}
+
+/* Button hover effects */
+.btn-delete:hover {
+    color: white; /* White text color on hover */
+    background-color:red; /* Dark blue background on hover */
+    border-color: red; /* Border color changes to match the background */
+}
+
+/* Remove blue background when button is clicked */
+.btn-delete:active,
+.btn-delete:focus {
+    background-color: red !important; /* Keep the transparent background */
+    border-color: black !important; /* Keep the black border */
+    outline: none; /* Remove the outline if any */
+}
+
+.search-job{
+    border:1px solid black;
+    background: transparent;
+    background-color: white;
+}
+
+.upload-container {
+    background: transparent;
+    border: 1px solid #dee2e6;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0px 0px 8px #0A0A33 ;
+}
+
+

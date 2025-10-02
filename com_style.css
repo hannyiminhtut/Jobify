@@ -1,0 +1,111 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    /*color-1: #0b1b32;
+    color-2: #26415e;
+    color-3: #83a6ce;*/
+  }
+  
+  body {
+    background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url(images/job\ ceo.png);
+    background-size: cover;
+    background-repeat: no-repeat; 
+    background-position: center;
+    height: 100vh;
+  }
+  
+
+  .navbar{
+    padding-top: 20px;
+  }
+
+  .navbar-toggler {
+    background-color: transparent !important; /* Remove background color */
+    border-color: transparent; /* Remove border */
+    margin-left: auto;
+  }
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba(255, 255, 255, 1)' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+
+
+
+  .logo{
+    border: 1px solid #83a6ce;
+    border-radius: 50%;
+    margin-left: 15px;
+  }
+
+  .jobify{
+    font-weight: 500;
+    color: aliceblue;
+    text-shadow: 0 0 2px aliceblue;
+    letter-spacing: 3px;
+  }
+
+  .cmpbutton {
+    background-color: #83a6ce;
+    padding: 15px;
+    margin-left: 30px;
+    margin-top: 10px;
+    color: #0b1b32;
+  }
+
+  .cmpbutton:hover {
+    background-color: aliceblue;
+    color: #0b1b32;
+    box-shadow: 0px 0px 7px #26415e;
+  }
+  
+  .bodytext{
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center;
+    text-align: center;
+    color: aliceblue;
+    height: 82vh;
+  }
+
+  .bodytext h2{
+    font-size: 3em;
+    margin-bottom: 15px;
+  }
+
+  .bodytext p{
+    font-size: 1.5em;
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+  
+/*coppy from main css */
+.btn-outline-primary {
+    border-width: 1px;
+    --bs-btn-font-weight: 200;
+    --bs-btn-color: white;
+    --bs-btn-bg: transparent;
+    --bs-btn-border-color: white;
+    --bs-btn-border-radius: .7rem;
+    --bs-btn-hover-color: skyblue;
+    --bs-btn-hover-bg:transparent ;
+    --bs-btn-hover-border-color: white;
+    --bs-btn-active-bg:transparent;
+    /*
+    --bs-btn-focus-shadow-rgb: rgb(139,112,112);
+    --bs-btn-active-color: #FF8C8C;
+    --bs-btn-active-bg: white;
+    --bs-btn-active-border-color: #FF8C8C;*/
+}
+
+.btn-creation:hover{
+    box-shadow: 0px 0px 10px aliceblue;
+    border:none;
+}
+
+.nav-btn{
+  background: transparent;
+
+}
